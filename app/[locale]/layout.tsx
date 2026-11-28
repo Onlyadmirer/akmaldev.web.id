@@ -96,7 +96,7 @@ export default async function LocaleLayout({
   const initialTheme = await getTheme();
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale} data-scroll-behavior='smooth' suppressHydrationWarning>
       <head>
         <Script
           defer
