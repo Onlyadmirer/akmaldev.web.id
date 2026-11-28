@@ -16,11 +16,11 @@ export async function generateMetadata({ params }: Props) {
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: "https://akmaldev.me/guestbook",
+      url: "https://www.akmaldev.web.id/guestbook",
       siteName: "Akmaldev",
       images: [
         {
-          url: "https://www.akmaldev.me/images/profile/akmal.jpg",
+          url: "https://www.akmaldev.web.id/images/profile/akmal.jpg",
           width: 1200,
           height: 630,
           alt: "Akmaldev Guestbook Showcase",
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Props) {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: ["https://www.akmaldev.me/images/profile/akmal.jpg"],
+      images: ["https://www.akmaldev.web.id/images/profile/akmal.jpg"],
     },
   };
 }

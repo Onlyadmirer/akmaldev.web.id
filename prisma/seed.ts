@@ -50,11 +50,11 @@ async function main() {
       projects: {
         create: [
           {
-            title: 'akmaldev.my.id',
-            url: 'https://akmaldev.my.id',
+            title: 'akmaldev.web.id',
+            url: 'https://www.akmaldev.web.id',
             description: 'Personal website & portfolio, built from scratch using Next.js, TypeScript, Tailwind',
             image: 'https://res.cloudinary.com/drldcq7wa/image/upload/Screenshot_2025-11-21_110728_dglyag',
-            slug: createSlug('akmaldev-my-id'),
+            slug: createSlug('akmaldev-web-id'),
             github: 'https://github.com/onlyadmirer',
             techStacks: {
               connect: [

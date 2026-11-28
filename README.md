@@ -2,7 +2,7 @@
 
 A modern portfolio website built with **Next.js 16**, **React 19**, and **TypeScript**. This site showcases top projects, achievements, technical skills, and interactive features such as a chat room and admin dashboard.
 
-🌐 **Website**: [akmaldev.my.id](https://akmaldev.my.id)
+🌐 **Website**: [akmaldev.web.id](https://www.akmaldev.web.id)
 
 ---
 
@@ -334,7 +334,7 @@ MIT License - Feel free to use this project!
 For partnership inquiries or questions, reach out:
 
 - 📧 Email: akmalrbc6@gmail.com
-- 💼 Website: [akmaldev.my.id](https://akmaldev.my.id)
+- 💼 Website: [akmaldev.web.id](https://www.akmaldev.web.id)
 - 🐙 GitHub: [Onlyadmirer](https://github.com/Onlyadmirer)
 
 ---

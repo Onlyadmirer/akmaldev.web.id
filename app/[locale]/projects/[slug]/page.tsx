@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props) {
     openGraph: {
       title: project.title,
       description: project.description,
-      url: `https://www.akmaldev.me/projects/${slug}`,
+      url: `https://www.akmaldev.web.id/projects/${slug}`,
       siteName: "Akmaldev",
       images: [
         {

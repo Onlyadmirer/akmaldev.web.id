@@ -25,7 +25,7 @@ const fontInterTight = Inter_Tight({
   variable: "--font-inter-tight",
 });
 
-const domain = process.env.NEXT_PUBLIC_DOMAIN || "https://www.akmaldev.me";
+const domain = process.env.NEXT_PUBLIC_DOMAIN || "https://www.akmaldev.web.id";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

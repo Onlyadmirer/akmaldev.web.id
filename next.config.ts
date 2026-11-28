@@ -25,7 +25,13 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'akmaldev.my.id',
+        hostname: 'akmaldev.web.id',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.akmaldev.web.id',
         port: '',
         pathname: '/**',
       },
