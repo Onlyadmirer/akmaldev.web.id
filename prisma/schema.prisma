@@ -117,7 +117,7 @@ model Projects {
   title String
   description String  @db.Text
   image String
-  url   String
+  url   String?
   github  String?
   slug  String      @unique
 

@@ -81,7 +81,7 @@ async function main() {
           },
           {
             title: 'VELO',
-            url: '',
+            url: null,
             description: 'On Update',
             image: 'https://res.cloudinary.com/drldcq7wa/image/upload/v1779608822/Screenshot_2026-05-24_154533_xpmrml.png',
             slug: createSlug('velo'),

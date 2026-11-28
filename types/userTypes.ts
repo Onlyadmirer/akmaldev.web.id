@@ -15,7 +15,7 @@ export type Projects = {
   image: string
   slug: string
   description: string
-  url: string
+  url: string | null
   stack: string[]
 }
 
